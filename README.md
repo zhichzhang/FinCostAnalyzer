@@ -1,8 +1,8 @@
-# Financing Costs Parser
+# Financing Costs Analyzer
 
 ## Overview
 
-This project implements a parser to extract and summarize financing costs from Excel applications, as requested in the internship technical exercise. The goal is to benchmark financing costs across projects by analyzing the last funding round.
+This project implements a analyzer to extract and summarize financing costs from Excel applications, as requested in the internship technical exercise. The goal is to benchmark financing costs across projects by analyzing the last funding round.
 
 ## Technical Stack
 

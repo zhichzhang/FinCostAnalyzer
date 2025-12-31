@@ -1,0 +1,42 @@
+============================================================
+Application: 25-674
+Flagged: True
+------------------------------------------------------------
+Construction Interest & Fees
+------------------------------------------------------------
+Construction Loan Interest          $   4,716,225
+Origination Fee                     $     411,000
+Credit Enhancement/Application Fee  $           0
+Bond Premium                        $           0
+Cost of Issuance                    $     213,262
+Title & Recording                   $      60,000
+Taxes                               $      80,000
+Insurance                           $     450,000
+Const. Lender Exp. & Const. Insp. Fees $      40,759
+------------------------------------------------------------
+Reported Total: $5,971,246
+Calculated Total: $5,971,246
+Reconciliation Validation: PASS
+Missing Items: N/A
+------------------------------------------------------------
+Permanent Financing
+------------------------------------------------------------
+Loan Origination Fee                $     112,111
+Credit Enhancement/Application Fee  $           0
+Title & Recording                   $      30,000
+Taxes                               $           0
+Insurance                           $           0
+Perm Lender Fees                    $      10,000
+------------------------------------------------------------
+Reported Total: $152,111
+Calculated Total: $152,111
+Reconciliation Validation: PASS
+Missing Items: N/A
+------------------------------------------------------------
+Combined Financing Costs: $6,123,357
+Per Unit: $73,775.39
+Per SF: $89.85
+Financing Costs as a Percentage of Hard Costs: N/A
+Hard Costs Availability: NO
+============================================================
+

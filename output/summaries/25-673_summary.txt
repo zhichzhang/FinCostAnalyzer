@@ -1,0 +1,42 @@
+============================================================
+Application: 25-673
+Flagged: False
+------------------------------------------------------------
+Construction Interest & Fees
+------------------------------------------------------------
+Construction Loan Interest          $   5,652,628
+Origination Fee                     $     421,959
+Credit Enhancement/Application Fee  $           0
+Bond Premium                        $     553,968
+Cost of Issuance                    $     673,891
+Title & Recording                   $     136,680
+Taxes                               $     118,594
+Insurance                           $   1,083,004
+Other: LAHD ULA + HHH Interest      $     741,971
+------------------------------------------------------------
+Reported Total: $9,382,695
+Calculated Total: $9,382,695
+Reconciliation Validation: PASS
+Missing Items: N/A
+------------------------------------------------------------
+Permanent Financing
+------------------------------------------------------------
+Loan Origination Fee                $      60,113
+Credit Enhancement/Application Fee  $           0
+Title & Recording                   $      20,000
+Taxes                               $           0
+Insurance                           $           0
+Other: Legal Expenses               $      20,000
+------------------------------------------------------------
+Reported Total: $100,113
+Calculated Total: $100,113
+Reconciliation Validation: PASS
+Missing Items: N/A
+------------------------------------------------------------
+Combined Financing Costs: $9,482,808
+Per Unit: $86,998.24
+Per SF: $106.88
+Financing Costs as a Percentage of Hard Costs: 17.26%
+Hard Costs Availability: YES
+============================================================
+

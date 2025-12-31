@@ -14,11 +14,6 @@ env/
 *.iml
 .vscode/
 
-# Output folders
-output/
-*.xlsx
-*.txt
-
 # System files
 .DS_Store
 Thumbs.db

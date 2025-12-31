@@ -1,0 +1,27 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+venv/
+env/
+.venv/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Output folders
+output/
+*.xlsx
+*.txt
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
